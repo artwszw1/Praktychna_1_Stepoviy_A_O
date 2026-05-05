@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userprefs
+*.usertasks
+
+# VS Code
+.vscode/
+
+# JetBrains Rider
+.idea/
+
+# NuGet
+*.nupkg
+*.lock.json
+!packages.lock.json
+packages/
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+
+# Auto-generated group data
+group_data.json
+*.bak.json
+
+# OS
+Thumbs.db
+.DS_Store
+Desktop.ini
